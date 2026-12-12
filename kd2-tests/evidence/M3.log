@@ -1,0 +1,33 @@
+﻿# M3  2026-12-12T19:15:06  snapshot=small
+
+Running 15 tests using 1 worker
+
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok  1 tests\m3.spec.js:23:3 › 1 reikšmė: A projekto stebėtojas ir narys › AT01 stebėtojas: createTask (394ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok  2 tests\m3.spec.js:31:3 › 1 reikšmė: A projekto stebėtojas ir narys › AT02 stebėtojas: updateTask (295ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok  3 tests\m3.spec.js:38:3 › 1 reikšmė: A projekto stebėtojas ir narys › AT03 stebėtojas: moveTaskPosition (324ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok  4 tests\m3.spec.js:48:3 › 1 reikšmė: A projekto stebėtojas ir narys › AT04 stebėtojas: removeTask (292ms)
+  GET /?controller=ProjectEditController&action=show&project_id=1 -> 403, žymeklis atskleistas: false
+  ok  5 tests\m3.spec.js:55:3 › 1 reikšmė: A projekto stebėtojas ir narys › AT05 narys: projekto nustatymai (780ms)
+  GET /?controller=ProjectPermissionController&action=index&project_id=1 -> 403, žymeklis atskleistas: false
+  ok  6 tests\m3.spec.js:60:3 › 1 reikšmė: A projekto stebėtojas ir narys › AT06 narys: projekto teisių valdymas (742ms)
+  GET /?controller=BoardViewController&action=show&project_id=1 -> 403, žymeklis atskleistas: false
+  ok  7 tests\m3.spec.js:67:3 › 2 reikšmė: B projekto narys prieš A projektą › AT07 narysB: A lenta (709ms)
+  GET /?controller=TaskViewController&action=show&task_id=1&project_id=1 -> 403, žymeklis atskleistas: false
+  ok  8 tests\m3.spec.js:72:3 › 2 reikšmė: B projekto narys prieš A projektą › AT08 narysB: A užduoties peržiūra (662ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok  9 tests\m3.spec.js:77:3 › 2 reikšmė: B projekto narys prieš A projektą › AT09 narysB: getTask (246ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok 10 tests\m3.spec.js:84:3 › 2 reikšmė: B projekto narys prieš A projektą › AT10 narysB: createTask A projekte (329ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok 11 tests\m3.spec.js:92:3 › 2 reikšmė: B projekto narys prieš A projektą › AT11 narysB: updateTask (287ms)
+  atsakymas: 403 {"jsonrpc":"2.0","error":{"code":403,"message":"Forbidden"},"id":null}
+  ok 12 tests\m3.spec.js:99:3 › 2 reikšmė: B projekto narys prieš A projektą › AT12 narysB: createComment (320ms)
+  ok 13 tests\m3.spec.js:111:3 › Kontroliniai (vadovas) › K-01 vadovas: getTask (246ms)
+  ok 14 tests\m3.spec.js:115:3 › Kontroliniai (vadovas) › K-02 vadovas: createTask (245ms)
+  ok 15 tests\m3.spec.js:119:3 › Kontroliniai (vadovas) › K-03 vadovas: projekto nustatymai (676ms)
+
+  15 passed (7.4s)

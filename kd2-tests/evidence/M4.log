@@ -1,0 +1,24 @@
+﻿# M4  2026-12-12T19:15:19  snapshot=small
+
+Running 6 tests using 1 worker
+
+  slapukai: KB_SID
+  po atsijungimo: 302 Location=/login žymeklis=false
+  ok 1 tests\m4.spec.js:19:7 › 1 reikšmė: A lenta › vadovas: senas slapukas po atsijungimo (998ms)
+  slapukai: KB_SID
+  po atsijungimo: 302 Location=/login žymeklis=false
+  ok 2 tests\m4.spec.js:19:7 › 1 reikšmė: A lenta › narys: senas slapukas po atsijungimo (886ms)
+  slapukai: KB_SID
+  po atsijungimo: 302 Location=/login žymeklis=false
+  ok 3 tests\m4.spec.js:19:7 › 1 reikšmė: A lenta › stebetojas: senas slapukas po atsijungimo (864ms)
+  slapukai: KB_SID
+  po atsijungimo: 302 Location=/login žymeklis=false
+  ok 4 tests\m4.spec.js:19:7 › 2 reikšmė: A užduotis › vadovas: senas slapukas po atsijungimo (864ms)
+  slapukai: KB_SID
+  po atsijungimo: 302 Location=/login žymeklis=false
+  ok 5 tests\m4.spec.js:19:7 › 2 reikšmė: A užduotis › narys: senas slapukas po atsijungimo (865ms)
+  slapukai: KB_SID
+  po atsijungimo: 302 Location=/login žymeklis=false
+  ok 6 tests\m4.spec.js:19:7 › 2 reikšmė: A užduotis › stebetojas: senas slapukas po atsijungimo (848ms)
+
+  6 passed (6.1s)

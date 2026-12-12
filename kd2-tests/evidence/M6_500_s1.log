@@ -1,0 +1,8 @@
+﻿# M6_500_s1  2026-12-12T19:16:59  snapshot=t500
+
+Running 1 test using 1 worker
+
+N=500 serija=1 mediana=1415 ms p95=1560 ms maks=1602 ms klaidų=0
+  ok 1 tests\m6.spec.js:13:1 › M6 lenta su 500 užduočių, serija 1 (56.5s)
+
+  1 passed (57.3s)

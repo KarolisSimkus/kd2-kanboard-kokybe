@@ -1,0 +1,19 @@
+﻿
+2026/12/12 16:53:48 [error] 15#15: *11 FastCGI sent in stderr: "PHP message: Kanboard: user narys authentication 
+failure with IP address: 172.17.0.1" while reading response header from upstream, client: 172.17.0.1, server: 
+localhost, request: "POST /login/check HTTP/1.1", upstream: "fastcgi://unix:/var/run/php-fpm.sock:", host: 
+"localhost:8080"
+2026/12/12 17:07:39 [error] 15#15: *13 FastCGI sent in stderr: "PHP message: Kanboard: user narys authentication 
+failure with IP address: 172.17.0.1" while reading response header from upstream, client: 172.17.0.1, server: 
+localhost, request: "POST /login/check HTTP/1.1", upstream: "fastcgi://unix:/var/run/php-fpm.sock:", host: 
+"localhost:8080"
+2026/12/12 17:09:29 [error] 15#15: *12 FastCGI sent in stderr: "PHP message: Kanboard: user narys authentication 
+failure with IP address: 172.17.0.1" while reading response header from upstream, client: 172.17.0.1, server: 
+localhost, request: "POST /login/check HTTP/1.1", upstream: "fastcgi://unix:/var/run/php-fpm.sock:", host: 
+"localhost:8080"
+2026/12/12 17:13:20 [error] 15#15: *11 FastCGI sent in stderr: "PHP message: Kanboard: user narys authentication 
+failure with IP address: 172.17.0.1" while reading response header from upstream, client: 172.17.0.1, server: 
+localhost, request: "POST /login/check HTTP/1.1", upstream: "fastcgi://unix:/var/run/php-fpm.sock:", host: 
+"localhost:8080"
+
+

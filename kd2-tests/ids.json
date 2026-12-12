@@ -1,0 +1,24 @@
+{
+  "projectA": 1,
+  "projectB": 2,
+  "columnsA": [
+    1,
+    2,
+    3
+  ],
+  "columnsB": [
+    4,
+    5,
+    6
+  ],
+  "swimlaneA": 1,
+  "markerTaskId": 1,
+  "markerTitle": "SLAPTA-A-UZDUOTIS",
+  "users": {
+    "vadovas": 2,
+    "narys": 3,
+    "stebetojas": 4,
+    "narysB": 5
+  },
+  "password": "Test12345!"
+}

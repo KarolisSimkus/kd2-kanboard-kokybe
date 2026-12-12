@@ -1,0 +1,26 @@
+﻿# M1  2026-12-12T19:13:17  snapshot=small
+
+Running 20 tests using 1 worker
+
+  ok  1 tests\m1.spec.js:35:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT01 galiojantys duomenys atveria paskyrą (837ms)
+  ok  2 tests\m1.spec.js:40:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT02 klaidingas slaptažodis nesukuria sesijos (613ms)
+  ok  3 tests\m1.spec.js:50:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT03 tuščia forma neleidžia prisijungti (306ms)
+  ok  4 tests\m1.spec.js:58:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT04 administratorius sukuria komandinį projektą (1.8s)
+  ok  5 tests\m1.spec.js:67:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT05 tuščias projekto pavadinimas atmetamas (1.2s)
+  ok  6 tests\m1.spec.js:75:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT06 projektas išlieka po atnaujinimo (1.8s)
+  ok  7 tests\m1.spec.js:86:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT07 užduotis tik su privalomais laukais (1.8s)
+  ok  8 tests\m1.spec.js:95:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT08 užduotis su 6 M2 laukais (2.0s)
+  ok  9 tests\m1.spec.js:110:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT09 tuščias užduoties pavadinimas atmetamas (1.3s)
+  ok 10 tests\m1.spec.js:118:3 › 1 reikšmė: F1-F3 (FT01-FT10) › FT10 užduotis atsiduria pasirinktame stulpelyje (1.8s)
+  ok 11 tests\m1.spec.js:130:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT11 pakeičiamas pavadinimas (1.9s)
+  ok 12 tests\m1.spec.js:139:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT12 pakeičiamas aprašymas (1.8s)
+  ok 13 tests\m1.spec.js:148:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT13 atšaukus redagavimą lieka sena reikšmė (1.4s)
+  ok 14 tests\m1.spec.js:159:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT14 tuščias pavadinimas nesugadina įrašo (1.2s)
+  ok 15 tests\m1.spec.js:169:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT15 užduotis priskiriama nariui (1.8s)
+  ok 16 tests\m1.spec.js:178:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT16 užduotis perpriskiriama kitam nariui (1.9s)
+  ok 17 tests\m1.spec.js:187:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT17 panaikinus priskyrimą užduotis nepriskirta (1.9s)
+  ok 18 tests\m1.spec.js:196:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT18 perkėlimas Planuojama -> Vykdoma (1.8s)
+  ok 19 tests\m1.spec.js:204:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT19 perkėlimas Vykdoma -> Atlikta (1.8s)
+  ok 20 tests\m1.spec.js:212:3 › 2 reikšmė: F4-F6 (FT11-FT20) › FT20 po atnaujinimo išlieka stulpelis ir užduočių skaičius (2.0s)
+
+  20 passed (31.9s)

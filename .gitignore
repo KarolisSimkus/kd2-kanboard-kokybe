@@ -1,0 +1,12 @@
+# Priklausomybės (atkuriamos: npm install)
+node_modules/
+
+# Laikini Playwright failai (oficialios ataskaitos yra evidence/*_report)
+kd2-tests/test-results/
+kd2-tests/playwright-report/
+
+# DB kopijose yra vietinio Kanboard API tokenas; kopijos sukuriamos iš naujo (seed.py + Save-KbSnapshot)
+kd2-tests/snapshots/
+
+# Word laikini failai
+~$*

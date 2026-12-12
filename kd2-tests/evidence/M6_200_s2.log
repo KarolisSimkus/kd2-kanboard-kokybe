@@ -1,0 +1,8 @@
+﻿# M6_200_s2  2026-12-12T19:16:00  snapshot=t200
+
+Running 1 test using 1 worker
+
+N=200 serija=2 mediana=549.5 ms p95=599 ms maks=605 ms klaidų=0
+  ok 1 tests\m6.spec.js:13:1 › M6 lenta su 200 užduočių, serija 2 (23.2s)
+
+  1 passed (24.0s)

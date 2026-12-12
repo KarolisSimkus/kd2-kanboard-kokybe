@@ -1,0 +1,53 @@
+﻿# M2_ribiniai  2026-12-12T19:14:28  snapshot=small
+
+Running 1 test using 1 worker
+
+DATASET=ribiniai sutampa 110/120 (91.67 %)
+  NEATITIKTIS užd.1 description: laukta "# Antraštė\n\n- punktas 1\n- punktas 2\n\n**01**" gauta "# Antraštė\r\n\r\n- punktas 1\r\n- punktas 2\r\n\r\n**01**"
+  NEATITIKTIS užd.2 description: laukta "Eilutė 1\nEilutė 2\n\nEilutė 4 su <script>alert(1)</script>" gauta "Eilutė 1\r\nEilutė 2\r\n\r\nEilutė 4 su <script>alert(1)</script>"
+  NEATITIKTIS užd.5 description: laukta "# Antraštė\n\n- punktas 1\n- punktas 2\n\n**05**" gauta "# Antraštė\r\n\r\n- punktas 1\r\n- punktas 2\r\n\r\n**05**"
+  NEATITIKTIS užd.6 description: laukta "Eilutė 1\nEilutė 2\n\nEilutė 4 su <script>alert(1)</script>" gauta "Eilutė 1\r\nEilutė 2\r\n\r\nEilutė 4 su <script>alert(1)</script>"
+  NEATITIKTIS užd.9 description: laukta "# Antraštė\n\n- punktas 1\n- punktas 2\n\n**09**" gauta "# Antraštė\r\n\r\n- punktas 1\r\n- punktas 2\r\n\r\n**09**"
+  NEATITIKTIS užd.10 description: laukta "Eilutė 1\nEilutė 2\n\nEilutė 4 su <script>alert(1)</script>" gauta "Eilutė 1\r\nEilutė 2\r\n\r\nEilutė 4 su <script>alert(1)</script>"
+  NEATITIKTIS užd.13 description: laukta "# Antraštė\n\n- punktas 1\n- punktas 2\n\n**13**" gauta "# Antraštė\r\n\r\n- punktas 1\r\n- punktas 2\r\n\r\n**13**"
+  NEATITIKTIS užd.14 description: laukta "Eilutė 1\nEilutė 2\n\nEilutė 4 su <script>alert(1)</script>" gauta "Eilutė 1\r\nEilutė 2\r\n\r\nEilutė 4 su <script>alert(1)</script>"
+  NEATITIKTIS užd.17 description: laukta "# Antraštė\n\n- punktas 1\n- punktas 2\n\n**17**" gauta "# Antraštė\r\n\r\n- punktas 1\r\n- punktas 2\r\n\r\n**17**"
+  NEATITIKTIS užd.18 description: laukta "Eilutė 1\nEilutė 2\n\nEilutė 4 su <script>alert(1)</script>" gauta "Eilutė 1\r\nEilutė 2\r\n\r\nEilutė 4 su <script>alert(1)</script>"
+  x  1 tests\m2.spec.js:41:1 › M2 ribiniai: 20 x 6 laukų (29.4s)
+
+
+  1) tests\m2.spec.js:41:1 › M2 ribiniai: 20 x 6 laukų ─────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 120
+    Received: 110
+
+      77 |   await test.info().attach('m2.csv', { path: file });
+      78 |
+    > 79 |   expect(matched).toBe(120);
+         |                   ^
+      80 | });
+      81 |
+        at C:\Users\Karolis\Desktop\rawrxd\Vilnius Tech\Semestras 7\Pragramu sistemu kokybė\kd2-tests\tests\m2.spec.js:79:19
+
+    attachment #1: m2.csv (text/csv) ───────────────────────────────────────────────────────────────
+    test-results\m2-M2-ribiniai-20-x-6-laukų\attachments\m2-csv-b37fbc2f0bc1fddc9d7015e2f277ce061cbd1837.csv
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\m2-M2-ribiniai-20-x-6-laukų\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\m2-M2-ribiniai-20-x-6-laukų\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\m2-M2-ribiniai-20-x-6-laukų\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\m2-M2-ribiniai-20-x-6-laukų\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests\m2.spec.js:41:1 › M2 ribiniai: 20 x 6 laukų ──────────────────────────────────────────────

@@ -1,0 +1,1 @@
+﻿n=2928 vidurkis=25.8 ms mediana=21.9 ms p95(KD1)=56 ms maks=385 ms

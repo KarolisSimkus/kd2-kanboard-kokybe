@@ -1,0 +1,4 @@
+﻿Užklausų: 500, lygiagretumas: 25
+HTTP būsenos: {200: 500}
+JSON-RPC klaidų: 36 (7.2 %)
+  36 x SQL Error[HY000]: SQLSTATE[HY000]: General error: 5 database is locked

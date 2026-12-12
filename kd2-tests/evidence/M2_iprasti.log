@@ -1,0 +1,8 @@
+﻿# M2_iprasti  2026-12-12T19:13:54  snapshot=small
+
+Running 1 test using 1 worker
+
+DATASET=iprasti sutampa 120/120 (100.00 %)
+  ok 1 tests\m2.spec.js:41:1 › M2 iprasti: 20 x 6 laukų (27.9s)
+
+  1 passed (28.7s)

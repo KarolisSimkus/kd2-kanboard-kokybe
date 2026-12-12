@@ -1,0 +1,122 @@
+﻿task,field,expected,actual,match
+1,title,"M2-01 Paruošti skaidres","M2-01 Paruošti skaidres",true
+1,description,"Aprašymas 01: peržiūrėti juodraštį.","Aprašymas 01: peržiūrėti juodraštį.",true
+1,project_id,"1","1",true
+1,column_id,"1","1",true
+1,owner_id,"3","3",true
+1,color_id,"yellow","yellow",true
+2,title,"M2-02 Paruošti skaidres","M2-02 Paruošti skaidres",true
+2,description,"Aprašymas 02: peržiūrėti juodraštį.","Aprašymas 02: peržiūrėti juodraštį.",true
+2,project_id,"1","1",true
+2,column_id,"2","2",true
+2,owner_id,"2","2",true
+2,color_id,"blue","blue",true
+3,title,"M2-03 Paruošti skaidres","M2-03 Paruošti skaidres",true
+3,description,"Aprašymas 03: peržiūrėti juodraštį.","Aprašymas 03: peržiūrėti juodraštį.",true
+3,project_id,"1","1",true
+3,column_id,"3","3",true
+3,owner_id,"0","0",true
+3,color_id,"green","green",true
+4,title,"M2-04 Paruošti skaidres","M2-04 Paruošti skaidres",true
+4,description,"Aprašymas 04: peržiūrėti juodraštį.","Aprašymas 04: peržiūrėti juodraštį.",true
+4,project_id,"1","1",true
+4,column_id,"1","1",true
+4,owner_id,"3","3",true
+4,color_id,"purple","purple",true
+5,title,"M2-05 Paruošti skaidres","M2-05 Paruošti skaidres",true
+5,description,"Aprašymas 05: peržiūrėti juodraštį.","Aprašymas 05: peržiūrėti juodraštį.",true
+5,project_id,"1","1",true
+5,column_id,"2","2",true
+5,owner_id,"2","2",true
+5,color_id,"red","red",true
+6,title,"M2-06 Paruošti skaidres","M2-06 Paruošti skaidres",true
+6,description,"Aprašymas 06: peržiūrėti juodraštį.","Aprašymas 06: peržiūrėti juodraštį.",true
+6,project_id,"1","1",true
+6,column_id,"3","3",true
+6,owner_id,"0","0",true
+6,color_id,"orange","orange",true
+7,title,"M2-07 Paruošti skaidres","M2-07 Paruošti skaidres",true
+7,description,"Aprašymas 07: peržiūrėti juodraštį.","Aprašymas 07: peržiūrėti juodraštį.",true
+7,project_id,"1","1",true
+7,column_id,"1","1",true
+7,owner_id,"3","3",true
+7,color_id,"grey","grey",true
+8,title,"M2-08 Paruošti skaidres","M2-08 Paruošti skaidres",true
+8,description,"Aprašymas 08: peržiūrėti juodraštį.","Aprašymas 08: peržiūrėti juodraštį.",true
+8,project_id,"1","1",true
+8,column_id,"2","2",true
+8,owner_id,"2","2",true
+8,color_id,"brown","brown",true
+9,title,"M2-09 Paruošti skaidres","M2-09 Paruošti skaidres",true
+9,description,"Aprašymas 09: peržiūrėti juodraštį.","Aprašymas 09: peržiūrėti juodraštį.",true
+9,project_id,"1","1",true
+9,column_id,"3","3",true
+9,owner_id,"0","0",true
+9,color_id,"deep_orange","deep_orange",true
+10,title,"M2-10 Paruošti skaidres","M2-10 Paruošti skaidres",true
+10,description,"Aprašymas 10: peržiūrėti juodraštį.","Aprašymas 10: peržiūrėti juodraštį.",true
+10,project_id,"1","1",true
+10,column_id,"1","1",true
+10,owner_id,"3","3",true
+10,color_id,"dark_grey","dark_grey",true
+11,title,"M2-11 Paruošti skaidres","M2-11 Paruošti skaidres",true
+11,description,"Aprašymas 11: peržiūrėti juodraštį.","Aprašymas 11: peržiūrėti juodraštį.",true
+11,project_id,"1","1",true
+11,column_id,"2","2",true
+11,owner_id,"2","2",true
+11,color_id,"pink","pink",true
+12,title,"M2-12 Paruošti skaidres","M2-12 Paruošti skaidres",true
+12,description,"Aprašymas 12: peržiūrėti juodraštį.","Aprašymas 12: peržiūrėti juodraštį.",true
+12,project_id,"1","1",true
+12,column_id,"3","3",true
+12,owner_id,"0","0",true
+12,color_id,"teal","teal",true
+13,title,"M2-13 Paruošti skaidres","M2-13 Paruošti skaidres",true
+13,description,"Aprašymas 13: peržiūrėti juodraštį.","Aprašymas 13: peržiūrėti juodraštį.",true
+13,project_id,"1","1",true
+13,column_id,"1","1",true
+13,owner_id,"3","3",true
+13,color_id,"cyan","cyan",true
+14,title,"M2-14 Paruošti skaidres","M2-14 Paruošti skaidres",true
+14,description,"Aprašymas 14: peržiūrėti juodraštį.","Aprašymas 14: peržiūrėti juodraštį.",true
+14,project_id,"1","1",true
+14,column_id,"2","2",true
+14,owner_id,"2","2",true
+14,color_id,"lime","lime",true
+15,title,"M2-15 Paruošti skaidres","M2-15 Paruošti skaidres",true
+15,description,"Aprašymas 15: peržiūrėti juodraštį.","Aprašymas 15: peržiūrėti juodraštį.",true
+15,project_id,"1","1",true
+15,column_id,"3","3",true
+15,owner_id,"0","0",true
+15,color_id,"light_green","light_green",true
+16,title,"M2-16 Paruošti skaidres","M2-16 Paruošti skaidres",true
+16,description,"Aprašymas 16: peržiūrėti juodraštį.","Aprašymas 16: peržiūrėti juodraštį.",true
+16,project_id,"1","1",true
+16,column_id,"1","1",true
+16,owner_id,"3","3",true
+16,color_id,"amber","amber",true
+17,title,"M2-17 Paruošti skaidres","M2-17 Paruošti skaidres",true
+17,description,"Aprašymas 17: peržiūrėti juodraštį.","Aprašymas 17: peržiūrėti juodraštį.",true
+17,project_id,"1","1",true
+17,column_id,"2","2",true
+17,owner_id,"2","2",true
+17,color_id,"yellow","yellow",true
+18,title,"M2-18 Paruošti skaidres","M2-18 Paruošti skaidres",true
+18,description,"Aprašymas 18: peržiūrėti juodraštį.","Aprašymas 18: peržiūrėti juodraštį.",true
+18,project_id,"1","1",true
+18,column_id,"3","3",true
+18,owner_id,"0","0",true
+18,color_id,"blue","blue",true
+19,title,"M2-19 Paruošti skaidres","M2-19 Paruošti skaidres",true
+19,description,"Aprašymas 19: peržiūrėti juodraštį.","Aprašymas 19: peržiūrėti juodraštį.",true
+19,project_id,"1","1",true
+19,column_id,"1","1",true
+19,owner_id,"3","3",true
+19,color_id,"green","green",true
+20,title,"M2-20 Paruošti skaidres","M2-20 Paruošti skaidres",true
+20,description,"Aprašymas 20: peržiūrėti juodraštį.","Aprašymas 20: peržiūrėti juodraštį.",true
+20,project_id,"1","1",true
+20,column_id,"2","2",true
+20,owner_id,"2","2",true
+20,color_id,"purple","purple",true
+# DATASET=iprasti sutampa 120/120 (100.00 %)

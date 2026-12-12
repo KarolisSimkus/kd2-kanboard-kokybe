@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<title>KD2 M7/M8 laikmatis</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; }
+  button { font-size: 1.1rem; padding: .5rem 1rem; margin: .2rem; }
+  #clock { font-size: 3rem; font-variant-numeric: tabular-nums; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+  td, th { border: 1px solid #999; padding: .3rem .5rem; text-align: left; }
+  textarea { width: 100%; height: 8rem; }
+</style>
+</head>
+<body>
+<h1>M7/M8 laikmatis (performance.now)</h1>
+<p>
+  Dalyvis <select id="p"><option>D1</option><option>D2</option><option>D3</option><option>D4</option><option>D5</option></select>
+  Bandymas <select id="a"><option>1</option><option>2</option></select>
+</p>
+<p>
+  <button id="start">Pradžia</button>
+  <button id="u1">U1 atlikta</button><button id="u2">U2 atlikta</button>
+  <button id="u3">U3 atlikta</button><button id="u4">U4 atlikta</button>
+  <button id="help">Pagalba</button><button id="fail">Nesėkmė (300 s)</button>
+</p>
+<div id="clock">0.0 s</div>
+<table><thead><tr><th>Dalyvis</th><th>Bandymas</th><th>Įvykis</th><th>Laikas, s</th></tr></thead><tbody id="log"></tbody></table>
+<h3>CSV (nukopijuoti į protokolą)</h3>
+<textarea id="csv" readonly>dalyvis,bandymas,ivykis,laikas_s</textarea>
+<script>
+  let t0 = null, timer = null;
+  const $ = (id) => document.getElementById(id);
+  function record(event) {
+    if (t0 === null && event !== 'pradzia') return;
+    const s = event === 'pradzia' ? 0 : (performance.now() - t0) / 1000;
+    const row = [$('p').value, $('a').value, event, s.toFixed(1)];
+    $('log').insertAdjacentHTML('beforeend', '<tr><td>' + row.join('</td><td>') + '</td></tr>');
+    $('csv').value += '\n' + row.join(',');
+  }
+  $('start').onclick = () => {
+    t0 = performance.now(); record('pradzia'); clearInterval(timer);
+    timer = setInterval(() => { $('clock').textContent = ((performance.now() - t0) / 1000).toFixed(1) + ' s'; }, 100);
+  };
+  ['u1', 'u2', 'u3', 'u4', 'help'].forEach((id) => { $(id).onclick = () => record(id); });
+  $('fail').onclick = () => { record('nesekme'); clearInterval(timer); t0 = null; };
+  $('u4').addEventListener('click', () => { clearInterval(timer); });
+</script>
+</body>
+</html>
